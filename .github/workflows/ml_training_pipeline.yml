@@ -25,7 +25,7 @@ jobs:
 
     name: Train and Evaluate ML Model
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     timeout-minutes: 10
 
@@ -37,7 +37,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.13.9"
+          python-version: "3.13"
 
       - name: Install dependencies
         run: |
