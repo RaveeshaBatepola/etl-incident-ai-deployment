@@ -1,0 +1,401 @@
+error_message,category
+Invalid column name in source table in pipeline inventory_load during transformation.,Schema Error
+Referenced database object does not exist in pipeline customer_load during extraction.,Schema Error
+Connection refused by target server in pipeline vendor_load during transformation.,Connection Error
+Source table does not exist in pipeline customer_load during extraction.,Schema Error
+Database connection unexpectedly closed in pipeline vendor_load during transformation.,Connection Error
+Source server is not responding in pipeline product_load during extraction.,Connection Error
+User is not authorized to access resource in pipeline inventory_load during transformation.,Permission Error
+Database connection unexpectedly closed in pipeline product_load during extraction.,Connection Error
+Source and target column counts do not match in pipeline sales_load during extraction.,Schema Error
+Invalid date format in source record in pipeline sales_load during extraction.,Data Quality Error
+Database connection timed out in pipeline inventory_load during transformation.,Connection Error
+Write permission denied on target table in pipeline customer_load during transformation.,Permission Error
+Connection reset during data extraction in pipeline sales_load during extraction.,Connection Error
+Network timeout during data transfer in pipeline vendor_load during extraction.,Connection Error
+Duplicate records detected in pipeline vendor_load during extraction.,Data Quality Error
+Database server is unreachable in pipeline vendor_load during extraction.,Connection Error
+Table definition mismatch in pipeline inventory_load during extraction.,Schema Error
+Access token has expired in pipeline sales_load during extraction.,Permission Error
+Target table schema has changed in pipeline customer_load during transformation.,Schema Error
+Invalid credentials for source system in pipeline product_load during transformation.,Permission Error
+Network timeout during data transfer in pipeline sales_load during transformation.,Connection Error
+Unable to connect to source database in pipeline product_load during transformation.,Connection Error
+Service account lacks required permissions in pipeline customer_load during transformation.,Permission Error
+Table definition mismatch in pipeline customer_load during transformation.,Schema Error
+Database connection timed out in pipeline customer_load during extraction.,Connection Error
+Service account lacks required permissions in pipeline sales_load during extraction.,Permission Error
+String or binary data would be truncated in pipeline product_load during extraction.,Data Quality Error
+Column mapping mismatch detected in pipeline product_load during transformation.,Schema Error
+Source and target column counts do not match in pipeline vendor_load during extraction.,Schema Error
+Null value found in mandatory column in pipeline product_load during extraction.,Data Quality Error
+Service account lacks required permissions in pipeline product_load during transformation.,Permission Error
+Unexpected empty value in required field in pipeline vendor_load during transformation.,Data Quality Error
+Source and target column counts do not match in pipeline customer_load during transformation.,Schema Error
+Connection reset during data extraction in pipeline sales_load during transformation.,Connection Error
+Target table schema has changed in pipeline vendor_load during extraction.,Schema Error
+String or binary data would be truncated in pipeline sales_load during extraction.,Data Quality Error
+String or binary data would be truncated in pipeline vendor_load during transformation.,Data Quality Error
+Authentication failed for service account in pipeline vendor_load during extraction.,Permission Error
+Invalid data type conversion in pipeline inventory_load during extraction.,Data Quality Error
+Numeric value exceeds allowed precision in pipeline customer_load during transformation.,Data Quality Error
+Invalid credentials for source system in pipeline customer_load during transformation.,Permission Error
+Connection reset during data extraction in pipeline product_load during transformation.,Connection Error
+Network timeout during data transfer in pipeline sales_load during extraction.,Connection Error
+Network connection interrupted in pipeline product_load during transformation.,Connection Error
+Source server is not responding in pipeline vendor_load during extraction.,Connection Error
+Invalid credentials for source system in pipeline vendor_load during extraction.,Permission Error
+Numeric value exceeds allowed precision in pipeline inventory_load during extraction.,Data Quality Error
+Data validation failed for source record in pipeline customer_load during transformation.,Data Quality Error
+Network connection interrupted in pipeline vendor_load during extraction.,Connection Error
+Invalid email format detected in pipeline vendor_load during transformation.,Data Quality Error
+Database server is unreachable in pipeline sales_load during extraction.,Connection Error
+User is not authorized to access resource in pipeline customer_load during transformation.,Permission Error
+Permission denied while reading source file in pipeline inventory_load during extraction.,Permission Error
+Network timeout during data transfer in pipeline customer_load during extraction.,Connection Error
+Access token has expired in pipeline product_load during extraction.,Permission Error
+Connection refused by target server in pipeline inventory_load during transformation.,Connection Error
+Column mapping mismatch detected in pipeline vendor_load during transformation.,Schema Error
+Invalid email format detected in pipeline vendor_load during extraction.,Data Quality Error
+Connection refused by target server in pipeline customer_load during extraction.,Connection Error
+Invalid data type conversion in pipeline vendor_load during extraction.,Data Quality Error
+Invalid date format in source record in pipeline product_load during extraction.,Data Quality Error
+Column definition changed in source system in pipeline product_load during extraction.,Schema Error
+Unexpected column in source file in pipeline product_load during transformation.,Schema Error
+Network timeout during data transfer in pipeline inventory_load during extraction.,Connection Error
+Null value found in mandatory column in pipeline customer_load during transformation.,Data Quality Error
+Connection refused by target server in pipeline customer_load during transformation.,Connection Error
+Unauthorized access to target database in pipeline vendor_load during extraction.,Permission Error
+Source and target column counts do not match in pipeline inventory_load during extraction.,Schema Error
+Service account lacks required permissions in pipeline product_load during extraction.,Permission Error
+Network timeout during data transfer in pipeline vendor_load during transformation.,Connection Error
+User is not authorized to access resource in pipeline customer_load during extraction.,Permission Error
+Numeric value exceeds allowed precision in pipeline customer_load during extraction.,Data Quality Error
+Database connection timed out in pipeline product_load during transformation.,Connection Error
+Database server is unreachable in pipeline product_load during transformation.,Connection Error
+Invalid credentials for source system in pipeline inventory_load during extraction.,Permission Error
+Required column missing from source schema in pipeline sales_load during extraction.,Schema Error
+Column mapping mismatch detected in pipeline sales_load during transformation.,Schema Error
+Write permission denied on target table in pipeline inventory_load during transformation.,Permission Error
+Invalid email format detected in pipeline sales_load during extraction.,Data Quality Error
+Referenced database object does not exist in pipeline inventory_load during transformation.,Schema Error
+Database connection timed out in pipeline vendor_load during transformation.,Connection Error
+Unable to connect to source database in pipeline inventory_load during extraction.,Connection Error
+Invalid column name in source table in pipeline vendor_load during extraction.,Schema Error
+Unexpected column in source file in pipeline customer_load during extraction.,Schema Error
+Table definition mismatch in pipeline product_load during extraction.,Schema Error
+Failed to establish database connection in pipeline vendor_load during transformation.,Connection Error
+Required column missing from source schema in pipeline inventory_load during extraction.,Schema Error
+Access denied to storage account in pipeline customer_load during transformation.,Permission Error
+Null value found in mandatory column in pipeline inventory_load during extraction.,Data Quality Error
+Database connection unexpectedly closed in pipeline customer_load during extraction.,Connection Error
+Target table schema has changed in pipeline vendor_load during transformation.,Schema Error
+Permission denied while reading source file in pipeline product_load during transformation.,Permission Error
+String or binary data would be truncated in pipeline inventory_load during extraction.,Data Quality Error
+Column mapping mismatch detected in pipeline customer_load during extraction.,Schema Error
+Data validation failed for source record in pipeline customer_load during extraction.,Data Quality Error
+Insufficient database privileges in pipeline product_load during extraction.,Permission Error
+Access token has expired in pipeline vendor_load during transformation.,Permission Error
+Invalid credentials for source system in pipeline customer_load during extraction.,Permission Error
+Target table schema has changed in pipeline inventory_load during transformation.,Schema Error
+Network timeout during data transfer in pipeline product_load during transformation.,Connection Error
+Required column missing from source schema in pipeline sales_load during transformation.,Schema Error
+String or binary data would be truncated in pipeline customer_load during extraction.,Data Quality Error
+Unable to connect to source database in pipeline sales_load during extraction.,Connection Error
+Failed to establish database connection in pipeline sales_load during extraction.,Connection Error
+Invalid data type conversion in pipeline vendor_load during transformation.,Data Quality Error
+Database connection timed out in pipeline sales_load during transformation.,Connection Error
+Unable to connect to source database in pipeline inventory_load during transformation.,Connection Error
+Duplicate records detected in pipeline sales_load during transformation.,Data Quality Error
+Unauthorized access to target database in pipeline product_load during transformation.,Permission Error
+Authentication failed for service account in pipeline inventory_load during transformation.,Permission Error
+Duplicate records detected in pipeline customer_load during transformation.,Data Quality Error
+Invalid credentials for source system in pipeline sales_load during transformation.,Permission Error
+Column definition changed in source system in pipeline vendor_load during extraction.,Schema Error
+Invalid credentials for source system in pipeline sales_load during extraction.,Permission Error
+Column definition changed in source system in pipeline sales_load during transformation.,Schema Error
+Failed to establish database connection in pipeline customer_load during extraction.,Connection Error
+Network timeout during data transfer in pipeline inventory_load during transformation.,Connection Error
+Referenced database object does not exist in pipeline product_load during transformation.,Schema Error
+Access denied to storage account in pipeline product_load during transformation.,Permission Error
+Referenced database object does not exist in pipeline customer_load during transformation.,Schema Error
+Invalid data type conversion in pipeline sales_load during transformation.,Data Quality Error
+Null value found in mandatory column in pipeline inventory_load during transformation.,Data Quality Error
+Unable to connect to source database in pipeline sales_load during transformation.,Connection Error
+Authentication failed for service account in pipeline sales_load during transformation.,Permission Error
+Network connection interrupted in pipeline product_load during extraction.,Connection Error
+Invalid email format detected in pipeline product_load during transformation.,Data Quality Error
+Unauthorized access to target database in pipeline customer_load during transformation.,Permission Error
+Permission denied while reading source file in pipeline vendor_load during extraction.,Permission Error
+Missing mandatory field in source data in pipeline sales_load during transformation.,Data Quality Error
+Required column missing from source schema in pipeline product_load during transformation.,Schema Error
+Insufficient database privileges in pipeline customer_load during transformation.,Permission Error
+Numeric value exceeds allowed precision in pipeline product_load during transformation.,Data Quality Error
+Unexpected column in source file in pipeline inventory_load during extraction.,Schema Error
+Invalid email format detected in pipeline sales_load during transformation.,Data Quality Error
+String or binary data would be truncated in pipeline inventory_load during transformation.,Data Quality Error
+Unexpected empty value in required field in pipeline product_load during extraction.,Data Quality Error
+Column mapping mismatch detected in pipeline inventory_load during transformation.,Schema Error
+Source and target column counts do not match in pipeline product_load during transformation.,Schema Error
+Source table does not exist in pipeline inventory_load during extraction.,Schema Error
+Access denied to storage account in pipeline sales_load during transformation.,Permission Error
+Connection refused by target server in pipeline sales_load during extraction.,Connection Error
+Duplicate records detected in pipeline inventory_load during transformation.,Data Quality Error
+Column definition changed in source system in pipeline customer_load during transformation.,Schema Error
+Invalid data type conversion in pipeline product_load during transformation.,Data Quality Error
+Unexpected empty value in required field in pipeline sales_load during extraction.,Data Quality Error
+Referenced database object does not exist in pipeline product_load during extraction.,Schema Error
+Connection reset during data extraction in pipeline inventory_load during transformation.,Connection Error
+String or binary data would be truncated in pipeline customer_load during transformation.,Data Quality Error
+Missing mandatory field in source data in pipeline product_load during transformation.,Data Quality Error
+Write permission denied on target table in pipeline vendor_load during transformation.,Permission Error
+Database connection timed out in pipeline sales_load during extraction.,Connection Error
+Permission denied while reading source file in pipeline vendor_load during transformation.,Permission Error
+Table definition mismatch in pipeline product_load during transformation.,Schema Error
+Invalid data type conversion in pipeline customer_load during extraction.,Data Quality Error
+Unable to connect to source database in pipeline customer_load during extraction.,Connection Error
+Unexpected empty value in required field in pipeline vendor_load during extraction.,Data Quality Error
+Null value found in mandatory column in pipeline vendor_load during transformation.,Data Quality Error
+Source server is not responding in pipeline customer_load during transformation.,Connection Error
+Insufficient database privileges in pipeline sales_load during extraction.,Permission Error
+Service account lacks required permissions in pipeline inventory_load during extraction.,Permission Error
+Access token has expired in pipeline product_load during transformation.,Permission Error
+Invalid column name in source table in pipeline inventory_load during extraction.,Schema Error
+Referenced database object does not exist in pipeline sales_load during extraction.,Schema Error
+Missing mandatory field in source data in pipeline inventory_load during extraction.,Data Quality Error
+Unauthorized access to target database in pipeline vendor_load during transformation.,Permission Error
+Source server is not responding in pipeline inventory_load during transformation.,Connection Error
+Access token has expired in pipeline sales_load during transformation.,Permission Error
+Missing mandatory field in source data in pipeline vendor_load during transformation.,Data Quality Error
+Numeric value exceeds allowed precision in pipeline sales_load during transformation.,Data Quality Error
+Column mapping mismatch detected in pipeline inventory_load during extraction.,Schema Error
+Database connection unexpectedly closed in pipeline vendor_load during extraction.,Connection Error
+Failed to establish database connection in pipeline inventory_load during transformation.,Connection Error
+Invalid date format in source record in pipeline vendor_load during transformation.,Data Quality Error
+Database connection unexpectedly closed in pipeline sales_load during extraction.,Connection Error
+Numeric value exceeds allowed precision in pipeline vendor_load during transformation.,Data Quality Error
+User is not authorized to access resource in pipeline sales_load during extraction.,Permission Error
+Database connection unexpectedly closed in pipeline sales_load during transformation.,Connection Error
+Target table schema has changed in pipeline inventory_load during extraction.,Schema Error
+Failed to establish database connection in pipeline inventory_load during extraction.,Connection Error
+Network connection interrupted in pipeline vendor_load during transformation.,Connection Error
+Connection refused by target server in pipeline sales_load during transformation.,Connection Error
+Numeric value exceeds allowed precision in pipeline product_load during extraction.,Data Quality Error
+Invalid date format in source record in pipeline vendor_load during extraction.,Data Quality Error
+Data validation failed for source record in pipeline vendor_load during extraction.,Data Quality Error
+Failed to establish database connection in pipeline sales_load during transformation.,Connection Error
+Unexpected empty value in required field in pipeline inventory_load during extraction.,Data Quality Error
+User is not authorized to access resource in pipeline product_load during extraction.,Permission Error
+Source table does not exist in pipeline inventory_load during transformation.,Schema Error
+Insufficient database privileges in pipeline sales_load during transformation.,Permission Error
+Unexpected empty value in required field in pipeline product_load during transformation.,Data Quality Error
+Invalid date format in source record in pipeline product_load during transformation.,Data Quality Error
+Numeric value exceeds allowed precision in pipeline sales_load during extraction.,Data Quality Error
+Access token has expired in pipeline customer_load during transformation.,Permission Error
+Source server is not responding in pipeline sales_load during extraction.,Connection Error
+Permission denied while reading source file in pipeline sales_load during extraction.,Permission Error
+Authentication failed for service account in pipeline customer_load during extraction.,Permission Error
+Permission denied while reading source file in pipeline sales_load during transformation.,Permission Error
+Unauthorized access to target database in pipeline product_load during extraction.,Permission Error
+Permission denied while reading source file in pipeline product_load during extraction.,Permission Error
+Access denied to storage account in pipeline vendor_load during extraction.,Permission Error
+Data validation failed for source record in pipeline vendor_load during transformation.,Data Quality Error
+Invalid column name in source table in pipeline vendor_load during transformation.,Schema Error
+Referenced database object does not exist in pipeline vendor_load during transformation.,Schema Error
+Source table does not exist in pipeline customer_load during transformation.,Schema Error
+Referenced database object does not exist in pipeline vendor_load during extraction.,Schema Error
+Invalid date format in source record in pipeline inventory_load during transformation.,Data Quality Error
+Connection refused by target server in pipeline inventory_load during extraction.,Connection Error
+Unable to connect to source database in pipeline customer_load during transformation.,Connection Error
+User is not authorized to access resource in pipeline product_load during transformation.,Permission Error
+Data validation failed for source record in pipeline product_load during transformation.,Data Quality Error
+Column mapping mismatch detected in pipeline vendor_load during extraction.,Schema Error
+String or binary data would be truncated in pipeline vendor_load during extraction.,Data Quality Error
+Invalid email format detected in pipeline inventory_load during transformation.,Data Quality Error
+User is not authorized to access resource in pipeline sales_load during transformation.,Permission Error
+Column definition changed in source system in pipeline inventory_load during transformation.,Schema Error
+String or binary data would be truncated in pipeline sales_load during transformation.,Data Quality Error
+Write permission denied on target table in pipeline inventory_load during extraction.,Permission Error
+Table definition mismatch in pipeline sales_load during transformation.,Schema Error
+Invalid credentials for source system in pipeline product_load during extraction.,Permission Error
+Referenced database object does not exist in pipeline sales_load during transformation.,Schema Error
+Write permission denied on target table in pipeline vendor_load during extraction.,Permission Error
+Missing mandatory field in source data in pipeline product_load during extraction.,Data Quality Error
+Unexpected column in source file in pipeline vendor_load during transformation.,Schema Error
+Duplicate records detected in pipeline sales_load during extraction.,Data Quality Error
+Invalid data type conversion in pipeline product_load during extraction.,Data Quality Error
+Unexpected empty value in required field in pipeline inventory_load during transformation.,Data Quality Error
+Unexpected empty value in required field in pipeline sales_load during transformation.,Data Quality Error
+Service account lacks required permissions in pipeline vendor_load during extraction.,Permission Error
+Database connection timed out in pipeline vendor_load during extraction.,Connection Error
+Invalid column name in source table in pipeline product_load during extraction.,Schema Error
+String or binary data would be truncated in pipeline product_load during transformation.,Data Quality Error
+Target table schema has changed in pipeline product_load during extraction.,Schema Error
+Target table schema has changed in pipeline sales_load during transformation.,Schema Error
+Network connection interrupted in pipeline sales_load during extraction.,Connection Error
+Invalid date format in source record in pipeline customer_load during extraction.,Data Quality Error
+Unauthorized access to target database in pipeline sales_load during transformation.,Permission Error
+Column mapping mismatch detected in pipeline product_load during extraction.,Schema Error
+Write permission denied on target table in pipeline customer_load during extraction.,Permission Error
+Access token has expired in pipeline inventory_load during extraction.,Permission Error
+Unauthorized access to target database in pipeline customer_load during extraction.,Permission Error
+Access token has expired in pipeline inventory_load during transformation.,Permission Error
+Invalid date format in source record in pipeline sales_load during transformation.,Data Quality Error
+Network timeout during data transfer in pipeline product_load during extraction.,Connection Error
+User is not authorized to access resource in pipeline vendor_load during extraction.,Permission Error
+Network connection interrupted in pipeline inventory_load during transformation.,Connection Error
+Source server is not responding in pipeline vendor_load during transformation.,Connection Error
+Invalid credentials for source system in pipeline inventory_load during transformation.,Permission Error
+Null value found in mandatory column in pipeline sales_load during transformation.,Data Quality Error
+Required column missing from source schema in pipeline inventory_load during transformation.,Schema Error
+Column definition changed in source system in pipeline sales_load during extraction.,Schema Error
+Duplicate records detected in pipeline vendor_load during transformation.,Data Quality Error
+Required column missing from source schema in pipeline product_load during extraction.,Schema Error
+Data validation failed for source record in pipeline product_load during extraction.,Data Quality Error
+Column definition changed in source system in pipeline customer_load during extraction.,Schema Error
+Database server is unreachable in pipeline product_load during extraction.,Connection Error
+Write permission denied on target table in pipeline sales_load during transformation.,Permission Error
+Failed to establish database connection in pipeline product_load during transformation.,Connection Error
+Source server is not responding in pipeline product_load during transformation.,Connection Error
+Required column missing from source schema in pipeline vendor_load during extraction.,Schema Error
+Data validation failed for source record in pipeline sales_load during extraction.,Data Quality Error
+Invalid data type conversion in pipeline inventory_load during transformation.,Data Quality Error
+Unable to connect to source database in pipeline vendor_load during extraction.,Connection Error
+Connection refused by target server in pipeline product_load during transformation.,Connection Error
+Network connection interrupted in pipeline inventory_load during extraction.,Connection Error
+Invalid email format detected in pipeline customer_load during extraction.,Data Quality Error
+Numeric value exceeds allowed precision in pipeline vendor_load during extraction.,Data Quality Error
+Insufficient database privileges in pipeline inventory_load during extraction.,Permission Error
+Table definition mismatch in pipeline vendor_load during extraction.,Schema Error
+Column mapping mismatch detected in pipeline customer_load during transformation.,Schema Error
+Database connection unexpectedly closed in pipeline product_load during transformation.,Connection Error
+Connection reset during data extraction in pipeline customer_load during transformation.,Connection Error
+Required column missing from source schema in pipeline customer_load during extraction.,Schema Error
+Column definition changed in source system in pipeline inventory_load during extraction.,Schema Error
+Access denied to storage account in pipeline product_load during extraction.,Permission Error
+Invalid email format detected in pipeline inventory_load during extraction.,Data Quality Error
+Database server is unreachable in pipeline customer_load during transformation.,Connection Error
+Insufficient database privileges in pipeline customer_load during extraction.,Permission Error
+Invalid column name in source table in pipeline sales_load during extraction.,Schema Error
+Unexpected column in source file in pipeline product_load during extraction.,Schema Error
+Permission denied while reading source file in pipeline customer_load during transformation.,Permission Error
+Database connection timed out in pipeline product_load during extraction.,Connection Error
+Unexpected column in source file in pipeline sales_load during extraction.,Schema Error
+Unauthorized access to target database in pipeline inventory_load during extraction.,Permission Error
+Null value found in mandatory column in pipeline customer_load during extraction.,Data Quality Error
+Column mapping mismatch detected in pipeline sales_load during extraction.,Schema Error
+Authentication failed for service account in pipeline customer_load during transformation.,Permission Error
+Source table does not exist in pipeline vendor_load during transformation.,Schema Error
+Invalid email format detected in pipeline customer_load during transformation.,Data Quality Error
+Database connection unexpectedly closed in pipeline inventory_load during extraction.,Connection Error
+Source table does not exist in pipeline product_load during transformation.,Schema Error
+Failed to establish database connection in pipeline customer_load during transformation.,Connection Error
+Database server is unreachable in pipeline sales_load during transformation.,Connection Error
+Connection refused by target server in pipeline vendor_load during extraction.,Connection Error
+Source and target column counts do not match in pipeline sales_load during transformation.,Schema Error
+Invalid column name in source table in pipeline customer_load during extraction.,Schema Error
+Unauthorized access to target database in pipeline sales_load during extraction.,Permission Error
+Network connection interrupted in pipeline sales_load during transformation.,Connection Error
+Insufficient database privileges in pipeline vendor_load during extraction.,Permission Error
+Target table schema has changed in pipeline customer_load during extraction.,Schema Error
+Source and target column counts do not match in pipeline customer_load during extraction.,Schema Error
+Referenced database object does not exist in pipeline inventory_load during extraction.,Schema Error
+Missing mandatory field in source data in pipeline vendor_load during extraction.,Data Quality Error
+Access token has expired in pipeline customer_load during extraction.,Permission Error
+Duplicate records detected in pipeline inventory_load during extraction.,Data Quality Error
+Failed to establish database connection in pipeline vendor_load during extraction.,Connection Error
+Duplicate records detected in pipeline product_load during transformation.,Data Quality Error
+Invalid date format in source record in pipeline inventory_load during extraction.,Data Quality Error
+Database connection timed out in pipeline inventory_load during extraction.,Connection Error
+Failed to establish database connection in pipeline product_load during extraction.,Connection Error
+Access denied to storage account in pipeline customer_load during extraction.,Permission Error
+Unable to connect to source database in pipeline product_load during extraction.,Connection Error
+Invalid data type conversion in pipeline sales_load during extraction.,Data Quality Error
+Database server is unreachable in pipeline customer_load during extraction.,Connection Error
+Write permission denied on target table in pipeline sales_load during extraction.,Permission Error
+User is not authorized to access resource in pipeline vendor_load during transformation.,Permission Error
+Source table does not exist in pipeline sales_load during extraction.,Schema Error
+Table definition mismatch in pipeline inventory_load during transformation.,Schema Error
+Authentication failed for service account in pipeline sales_load during extraction.,Permission Error
+Target table schema has changed in pipeline sales_load during extraction.,Schema Error
+Invalid column name in source table in pipeline sales_load during transformation.,Schema Error
+Source table does not exist in pipeline vendor_load during extraction.,Schema Error
+Column definition changed in source system in pipeline product_load during transformation.,Schema Error
+Write permission denied on target table in pipeline product_load during extraction.,Permission Error
+Unexpected column in source file in pipeline customer_load during transformation.,Schema Error
+Service account lacks required permissions in pipeline customer_load during extraction.,Permission Error
+Write permission denied on target table in pipeline product_load during transformation.,Permission Error
+Access denied to storage account in pipeline vendor_load during transformation.,Permission Error
+Source and target column counts do not match in pipeline inventory_load during transformation.,Schema Error
+Invalid column name in source table in pipeline customer_load during transformation.,Schema Error
+Missing mandatory field in source data in pipeline customer_load during transformation.,Data Quality Error
+Database server is unreachable in pipeline vendor_load during transformation.,Connection Error
+Source table does not exist in pipeline sales_load during transformation.,Schema Error
+Unexpected empty value in required field in pipeline customer_load during extraction.,Data Quality Error
+Access denied to storage account in pipeline inventory_load during transformation.,Permission Error
+Unexpected column in source file in pipeline inventory_load during transformation.,Schema Error
+Null value found in mandatory column in pipeline product_load during transformation.,Data Quality Error
+Connection reset during data extraction in pipeline vendor_load during transformation.,Connection Error
+Database connection timed out in pipeline customer_load during transformation.,Connection Error
+Database server is unreachable in pipeline inventory_load during transformation.,Connection Error
+Source server is not responding in pipeline customer_load during extraction.,Connection Error
+Invalid column name in source table in pipeline product_load during transformation.,Schema Error
+Connection refused by target server in pipeline product_load during extraction.,Connection Error
+Source and target column counts do not match in pipeline vendor_load during transformation.,Schema Error
+Database connection unexpectedly closed in pipeline customer_load during transformation.,Connection Error
+Permission denied while reading source file in pipeline inventory_load during transformation.,Permission Error
+Connection reset during data extraction in pipeline vendor_load during extraction.,Connection Error
+Authentication failed for service account in pipeline product_load during transformation.,Permission Error
+Source and target column counts do not match in pipeline product_load during extraction.,Schema Error
+Required column missing from source schema in pipeline customer_load during transformation.,Schema Error
+Unable to connect to source database in pipeline vendor_load during transformation.,Connection Error
+Insufficient database privileges in pipeline product_load during transformation.,Permission Error
+Source server is not responding in pipeline inventory_load during extraction.,Connection Error
+Table definition mismatch in pipeline vendor_load during transformation.,Schema Error
+Missing mandatory field in source data in pipeline sales_load during extraction.,Data Quality Error
+User is not authorized to access resource in pipeline inventory_load during extraction.,Permission Error
+Service account lacks required permissions in pipeline vendor_load during transformation.,Permission Error
+Duplicate records detected in pipeline product_load during extraction.,Data Quality Error
+Access denied to storage account in pipeline sales_load during extraction.,Permission Error
+Invalid credentials for source system in pipeline vendor_load during transformation.,Permission Error
+Insufficient database privileges in pipeline inventory_load during transformation.,Permission Error
+Required column missing from source schema in pipeline vendor_load during transformation.,Schema Error
+Connection reset during data extraction in pipeline product_load during extraction.,Connection Error
+Connection reset during data extraction in pipeline customer_load during extraction.,Connection Error
+Invalid email format detected in pipeline product_load during extraction.,Data Quality Error
+Data validation failed for source record in pipeline inventory_load during transformation.,Data Quality Error
+Service account lacks required permissions in pipeline sales_load during transformation.,Permission Error
+Data validation failed for source record in pipeline sales_load during transformation.,Data Quality Error
+Missing mandatory field in source data in pipeline inventory_load during transformation.,Data Quality Error
+Connection reset during data extraction in pipeline inventory_load during extraction.,Connection Error
+Database server is unreachable in pipeline inventory_load during extraction.,Connection Error
+Authentication failed for service account in pipeline product_load during extraction.,Permission Error
+Target table schema has changed in pipeline product_load during transformation.,Schema Error
+Unexpected column in source file in pipeline vendor_load during extraction.,Schema Error
+Network connection interrupted in pipeline customer_load during transformation.,Connection Error
+Insufficient database privileges in pipeline vendor_load during transformation.,Permission Error
+Missing mandatory field in source data in pipeline customer_load during extraction.,Data Quality Error
+Table definition mismatch in pipeline sales_load during extraction.,Schema Error
+Unexpected empty value in required field in pipeline customer_load during transformation.,Data Quality Error
+Column definition changed in source system in pipeline vendor_load during transformation.,Schema Error
+Authentication failed for service account in pipeline vendor_load during transformation.,Permission Error
+Unexpected column in source file in pipeline sales_load during transformation.,Schema Error
+Access denied to storage account in pipeline inventory_load during extraction.,Permission Error
+Numeric value exceeds allowed precision in pipeline inventory_load during transformation.,Data Quality Error
+Duplicate records detected in pipeline customer_load during extraction.,Data Quality Error
+Invalid data type conversion in pipeline customer_load during transformation.,Data Quality Error
+Unauthorized access to target database in pipeline inventory_load during transformation.,Permission Error
+Database connection unexpectedly closed in pipeline inventory_load during transformation.,Connection Error
+Access token has expired in pipeline vendor_load during extraction.,Permission Error
+Source server is not responding in pipeline sales_load during transformation.,Connection Error
+Permission denied while reading source file in pipeline customer_load during extraction.,Permission Error
+Source table does not exist in pipeline product_load during extraction.,Schema Error
+Invalid date format in source record in pipeline customer_load during transformation.,Data Quality Error
+Service account lacks required permissions in pipeline inventory_load during transformation.,Permission Error
+Network connection interrupted in pipeline customer_load during extraction.,Connection Error
+Data validation failed for source record in pipeline inventory_load during extraction.,Data Quality Error
+Network timeout during data transfer in pipeline customer_load during transformation.,Connection Error
+Null value found in mandatory column in pipeline sales_load during extraction.,Data Quality Error
+Table definition mismatch in pipeline customer_load during extraction.,Schema Error
+Authentication failed for service account in pipeline inventory_load during extraction.,Permission Error
+Null value found in mandatory column in pipeline vendor_load during extraction.,Data Quality Error
