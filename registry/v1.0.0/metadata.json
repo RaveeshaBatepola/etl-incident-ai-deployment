@@ -1,0 +1,16 @@
+{
+    "model_name": "etl-incident-classifier",
+    "model_version": "v1.0.0",
+    "model_source": "GitHub Actions",
+    "registered_at": "2026-12-28T19:35:09.716118+00:00",
+    "model_file": "model.joblib",
+    "model_checksum_sha256": "bea622f4d0d40bfa92067807d479a77071ef5f86eb19d219a9e0b72964210bc3",
+    "accuracy": 0.875,
+    "f1_score": 0.8666666666666666,
+    "evaluation_gate": "PASSED",
+    "registration_status": "REGISTERED",
+    "approval_status": "PENDING",
+    "deployment_eligible": false,
+    "approved_by": null,
+    "approved_at": null
+}
