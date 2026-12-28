@@ -12,3 +12,4 @@ models/confusion_matrix.csv
 models/gate_result.json
 models/cloud_candidate/
 registry/**/*.joblib
+registry/*.zip

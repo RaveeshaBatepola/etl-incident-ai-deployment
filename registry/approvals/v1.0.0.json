@@ -1,0 +1,12 @@
+{
+    "model_name": "etl-incident-classifier",
+    "model_version": "v1.0.0",
+    "model_checksum_sha256": "bea622f4d0d40bfa92067807d479a77071ef5f86eb19d219a9e0b72964210bc3",
+    "accuracy": 0.875,
+    "f1_score": 0.8666666666666666,
+    "evaluation_gate": "PASSED",
+    "approval_status": "APPROVED",
+    "deployment_eligible": true,
+    "approved_by": "Raveesha",
+    "approved_at": "2026-12-28T19:56:10.167681+00:00"
+}
