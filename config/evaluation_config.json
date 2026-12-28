@@ -1,0 +1,4 @@
+{
+    "min_accuracy": 0.75,
+    "min_f1_score": 0.75
+}

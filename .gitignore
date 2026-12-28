@@ -5,3 +5,8 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+models/*.joblib
+models/metrics.json
+models/confusion_matrix.csv
+models/gate_result.json
