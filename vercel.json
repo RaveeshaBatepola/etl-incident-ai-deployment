@@ -1,0 +1,14 @@
+
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "buildCommand": "python src/download_model.py",
+    "functions": {
+        "app/main.py": {
+            "maxDuration": 60,
+            "excludeFiles": "{docs/**,tests/**,data/**,models/**,.github/**}"
+        }
+    },
+    "git": {
+        "deploymentEnabled": false
+    }
+}
