@@ -1,0 +1,128 @@
+
+name: Automated CI/CD Deployment Pipeline
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-deployment
+  cancel-in-progress: false
+
+jobs:
+  validate-and-deploy:
+    name: Validate and Deploy Approved Model
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    env:
+      MODEL_VERSION: v1.0.0
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download and verify approved model
+        run: |
+          python src/download_model.py
+
+      - name: Run automated API tests
+        env:
+          API_KEY: ci-test-key-not-for-production
+        run: |
+          mkdir -p deployment-evidence
+          python -m pytest tests/test_api.py -v \
+            --junitxml=deployment-evidence/api_test_report.xml
+
+      - name: Upload automated test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: deployment-test-evidence
+          path: deployment-evidence/
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel
+
+      - name: Pull Vercel production configuration
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          vercel pull --yes \
+            --environment=production \
+            --token="$VERCEL_TOKEN"
+
+      - name: Build production application
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          vercel build --prod \
+            --token="$VERCEL_TOKEN"
+
+      - name: Deploy application to Vercel
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          vercel deploy --prebuilt --prod \
+            --token="$VERCEL_TOKEN"
+
+      - name: Verify deployed application health
+        run: |
+          python - <<'PY'
+          import json
+          import time
+          from urllib.request import urlopen
+
+          url = (
+              "https://etl-incident-ai-deployment"
+              ".vercel.app/health"
+          )
+
+          for attempt in range(6):
+              try:
+                  with urlopen(url, timeout=60) as response:
+                      result = json.load(response)
+
+                  assert result["status"] == "healthy"
+                  assert result["model_version"] == "v1.0.0"
+                  assert result["model_loaded"] is True
+
+                  print(json.dumps(result, indent=4))
+                  print("PRODUCTION HEALTH CHECK PASSED")
+                  break
+
+              except Exception as error:
+                  print(f"Attempt {attempt + 1}: {error}")
+
+                  if attempt == 5:
+                      raise
+
+                  time.sleep(10)
+          PY
+
+      - name: Deployment completed
+        run: |
+          echo "Approved model v1.0.0 deployed successfully."
+          echo "All automated validation checks passed."
