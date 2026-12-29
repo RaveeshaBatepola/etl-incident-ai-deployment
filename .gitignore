@@ -13,3 +13,4 @@ models/gate_result.json
 models/cloud_candidate/
 registry/**/*.joblib
 registry/*.zip
+models/failed_candidate/

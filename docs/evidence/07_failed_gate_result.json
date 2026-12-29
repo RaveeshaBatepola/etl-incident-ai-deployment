@@ -1,0 +1,10 @@
+{
+    "accuracy": 0.25,
+    "min_accuracy": 0.75,
+    "accuracy_passed": false,
+    "f1_score": 0.1,
+    "min_f1_score": 0.75,
+    "f1_passed": false,
+    "gate_passed": false,
+    "status": "FAILED"
+}

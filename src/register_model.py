@@ -1,11 +1,13 @@
 
 from pathlib import Path
 from datetime import datetime, timezone
+import argparse
 import json
 import shutil
 import hashlib
 import math
 import sys
+import re
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -30,11 +32,23 @@ def calculate_checksum(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def register_model():
+def register_model(
+    candidate_dir=CANDIDATE_DIR,
+    model_version=MODEL_VERSION,
+    model_source="GitHub Actions"
+):
 
-    model_path = CANDIDATE_DIR / "candidate_model.joblib"
-    metrics_path = CANDIDATE_DIR / "metrics.json"
-    gate_path = CANDIDATE_DIR / "gate_result.json"
+    # Validate model version format
+    if not re.fullmatch(
+        r"v\d+\.\d+\.\d+(?:-[A-Za-z0-9.-]+)?",
+        model_version
+    ):
+        raise ValueError("Invalid model version format.")
+
+    # Candidate file paths
+    model_path = candidate_dir / "candidate_model.joblib"
+    metrics_path = candidate_dir / "metrics.json"
+    gate_path = candidate_dir / "gate_result.json"
 
     # Check required files
     for path in [model_path, metrics_path, gate_path]:
@@ -61,6 +75,7 @@ def register_model():
         if not math.isfinite(value) or not 0 <= value <= 1:
             raise ValueError("Invalid evaluation metric.")
 
+    # Check minimum performance thresholds
     if (
         accuracy < config["min_accuracy"]
         or f1_score < config["min_f1_score"]
@@ -69,6 +84,7 @@ def register_model():
             "Registration blocked: thresholds not satisfied."
         )
 
+    # Check consistency of evaluation results
     if (
         accuracy != gate["accuracy"]
         or f1_score != gate["f1_score"]
@@ -78,11 +94,12 @@ def register_model():
         )
 
     # Create version-specific registry folder
-    version_dir = REGISTRY_DIR / MODEL_VERSION
+    version_dir = REGISTRY_DIR / model_version
 
+    # Prevent overwriting an existing model version
     if version_dir.exists():
         raise ValueError(
-            f"Model version {MODEL_VERSION} already exists."
+            f"Model version {model_version} already exists."
         )
 
     version_dir.mkdir(parents=True)
@@ -97,8 +114,8 @@ def register_model():
     # Create model metadata
     metadata = {
         "model_name": MODEL_NAME,
-        "model_version": MODEL_VERSION,
-        "model_source": "GitHub Actions",
+        "model_version": model_version,
+        "model_source": model_source,
         "registered_at": datetime.now(
             timezone.utc
         ).isoformat(),
@@ -121,10 +138,12 @@ def register_model():
     with open(metadata_path, "w", encoding="utf-8") as file:
         json.dump(metadata, file, indent=4)
 
+    # Display registration results
     print("\nMODEL REGISTRATION")
     print("=" * 45)
     print(f"Model name: {MODEL_NAME}")
-    print(f"Model version: {MODEL_VERSION}")
+    print(f"Model version: {model_version}")
+    print(f"Model source: {model_source}")
     print(f"Accuracy: {accuracy:.2%}")
     print(f"F1-score: {f1_score:.2%}")
     print("Evaluation gate: PASSED")
@@ -137,8 +156,36 @@ def register_model():
 
 
 if __name__ == "__main__":
+
+    parser = argparse.ArgumentParser(
+        description="Register an evaluated ML model."
+    )
+
+    parser.add_argument(
+        "--candidate-dir",
+        type=Path,
+        default=CANDIDATE_DIR
+    )
+
+    parser.add_argument(
+        "--version",
+        default=MODEL_VERSION
+    )
+
+    parser.add_argument(
+        "--source",
+        default="GitHub Actions"
+    )
+
+    args = parser.parse_args()
+
     try:
-        register_model()
+        register_model(
+            candidate_dir=args.candidate_dir,
+            model_version=args.version,
+            model_source=args.source
+        )
+
     except Exception as error:
         print(f"Model registration failed: {error}")
         sys.exit(1)
