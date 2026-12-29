@@ -1,4 +1,8 @@
 
+
+import ssl
+import truststore
+
 from pathlib import Path
 from urllib.request import Request, urlopen
 from tempfile import TemporaryDirectory
@@ -115,7 +119,18 @@ def download_model():
             }
         )
 
-        with urlopen(request, timeout=60) as response:
+        # Use operating system certificate verification
+        ssl_context = truststore.SSLContext(
+            ssl.PROTOCOL_TLS_CLIENT
+        )
+
+        # Download model package securely
+        with urlopen(
+            request,
+            timeout=60,
+            context=ssl_context
+        ) as response:
+
             with open(zip_path, "wb") as file:
                 shutil.copyfileobj(response, file)
 
@@ -132,6 +147,7 @@ def download_model():
                     )
 
                 with archive.open(filename) as source:
+
                     with open(
                         temp_path / filename,
                         "wb"
