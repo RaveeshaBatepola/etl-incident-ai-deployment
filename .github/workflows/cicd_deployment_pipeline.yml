@@ -46,8 +46,7 @@ jobs:
           API_KEY: ci-test-key-not-for-production
         run: |
           mkdir -p deployment-evidence
-          python -m pytest tests/test_api.py -v \
-            --junitxml=deployment-evidence/api_test_report.xml
+          python -m pytest tests/ -v --junitxml=deployment-evidence/api_test_report.xml
 
       - name: Upload automated test evidence
         if: always()

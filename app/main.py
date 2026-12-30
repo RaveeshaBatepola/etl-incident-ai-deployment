@@ -1,4 +1,5 @@
 
+
 import os
 import secrets
 
@@ -20,10 +21,14 @@ from fastapi.security import APIKeyHeader
 from app.schemas import (
     PredictionRequest,
     PredictionResponse,
-    HealthResponse
+    HealthResponse,
+    AnalysisResponse
 )
 
 from app.model_service import ModelService
+from app.llm_service import LLMService
+from app.pii_service import mask_pii
+from app.guardrails import is_safe_input
 
 
 # Load environment variables
@@ -38,8 +43,9 @@ MODEL_VERSION = os.getenv(
     "v1.0.0"
 )
 
-# Initialize model service
+# Initialize services
 model_service = ModelService(MODEL_VERSION)
+llm_service = LLMService()
 
 # Define API key header
 api_key_header = APIKeyHeader(
@@ -78,12 +84,10 @@ async def lifespan(app: FastAPI):
             "A valid API_KEY must be configured."
         )
 
-    # Load approved model at startup
     model_service.load_model()
 
     yield
 
-    # Release model during shutdown
     model_service.model = None
 
 
@@ -92,9 +96,10 @@ app = FastAPI(
     title="ETL Incident AI Service",
     description=(
         "Authenticated ETL failure classification "
-        "using an approved machine learning model."
+        "and foundation model incident analysis "
+        "with PII protection and safety guardrails."
     ),
-    version="1.0.0",
+    version="1.1.0",
     lifespan=lifespan
 )
 
@@ -149,3 +154,59 @@ def predict(request: PredictionRequest):
             status_code=503,
             detail="Prediction service unavailable."
         )
+
+
+# Authenticated incident analysis endpoint
+@app.post(
+    "/analyze",
+    response_model=AnalysisResponse,
+    dependencies=[Depends(verify_api_key)]
+)
+def analyze(request: PredictionRequest):
+
+    original_message = request.error_message
+
+    # Mask sensitive information
+    sanitized_message, pii_types = mask_pii(
+        original_message
+    )
+
+    # Perform custom ML classification
+    try:
+
+        prediction = model_service.predict(
+            sanitized_message
+        )
+
+    except Exception:
+
+        raise HTTPException(
+            status_code=503,
+            detail="Prediction service unavailable."
+        )
+
+    category = prediction["predicted_category"]
+
+    # Check original input for prompt injection
+    if not is_safe_input(original_message):
+
+        analysis = llm_service.fallback(
+            category,
+            "INPUT_BLOCKED"
+        )
+
+    else:
+
+        # Only sanitized information is sent to Groq
+        analysis = llm_service.analyze(
+            sanitized_message,
+            category
+        )
+
+    # Combine custom ML and foundation model results
+    return {
+        **prediction,
+        **analysis,
+        "pii_detected": bool(pii_types),
+        "pii_types": pii_types
+    }
